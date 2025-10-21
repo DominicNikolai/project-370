@@ -1,18 +1,3 @@
-"use strict";
-
-/*
-        Very, very much inspired by Ben Matthews' pen: https://codepen.io/tsuhre/full/BaXJrgw
-        though I did not have a look at his code
-        */
-
-/* each kind of piece in this tiling is assigned a number which tells in binary which sides are crossed by a line:
-           1 for top
-           2 for left
-           4 for right
-           8 for bottom
-           for example, the tile with a quater circle in its top-left corner has a line crossings its to and left sides=> encoded1+2=3
-           Only tiles with numbers 3,5,6,9,10 and 12 actually exist (4-bit numbers with two 1s)
-        */
 
 const NB_SQUARES_MIN = 20; // number of squares in lRef(geometric mean of canvas width and height)
 const NB_SQUARES_MAX = 30;
