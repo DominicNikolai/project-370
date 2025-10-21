@@ -1,5 +1,4 @@
-
-const NB_SQUARES_MIN = 20; // number of squares in lRef(geometric mean of canvas width and height)
+const NB_SQUARES_MIN = 20; 
 const NB_SQUARES_MAX = 30;
 const WINDOW_WIDTH_DURATION = 20; // in seconds; used for horizontal scrolling speed : time to cross the screen horizontally
 
